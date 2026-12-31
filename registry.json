@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "projects": [
     {
       "name": "物理实验项目书",
@@ -9,7 +9,12 @@
       "zh": "根据实验记录梳理项目书，检查图表、有效数字和不确定度。",
       "en": "Review physics competition reports, figures, significant digits and uncertainty.",
       "path": "skills/physics-experiment-project-book",
-      "commit": "9d8d1a8a6a5accd3ef4dc34055187a5cfcc2aae1"
+      "commit": "9d8d1a8a6a5accd3ef4dc34055187a5cfcc2aae1",
+      "kind": "submodule",
+      "author": "Qbqio",
+      "license": null,
+      "license_url": null,
+      "entry": "https://github.com/Qbqio/physics-experiment-project-book/blob/9d8d1a8a6a5accd3ef4dc34055187a5cfcc2aae1/SKILL.md"
     },
     {
       "name": "WorkBuddy Bridge",
@@ -20,7 +25,12 @@
       "en": "Delegate tasks from Codex on Windows, recover results and queue documents for review without forced restarts.",
       "upstream": "https://github.com/luoliabalabala/workbuddy-bridge",
       "path": "plugins/workbuddy-bridge",
-      "commit": "582e90be20c021060ea1f23031030038e2f967a0"
+      "commit": "582e90be20c021060ea1f23031030038e2f967a0",
+      "kind": "submodule",
+      "author": "luoliabalabala",
+      "license": "MIT",
+      "license_url": "https://github.com/Qbqio/workbuddy-bridge/blob/582e90be20c021060ea1f23031030038e2f967a0/LICENSE",
+      "entry": "https://github.com/Qbqio/workbuddy-bridge/blob/582e90be20c021060ea1f23031030038e2f967a0/plugins/workbuddy-bridge/skills/workbuddy-bridge/SKILL.md"
     },
     {
       "name": "REA",
@@ -29,7 +39,14 @@
       "url": "https://github.com/Qbqio/rea",
       "zh": "查看本地软件分析工具的项目分支和上游说明。",
       "en": "Explore the local software analysis toolkit and its upstream documentation.",
-      "upstream": "https://github.com/morluto/rea"
+      "upstream": "https://github.com/morluto/rea",
+      "path": "mcp/rea",
+      "kind": "guide",
+      "author": "morluto",
+      "license": "MIT",
+      "license_url": "https://github.com/Qbqio/rea/blob/ac6ef95e12335bdc054ccaaa96c32474cf8789ea/LICENSE",
+      "entry": "https://github.com/Qbqio/rea/blob/ac6ef95e12335bdc054ccaaa96c32474cf8789ea/.agents/skills/reverse-engineer-anything/SKILL.md",
+      "reviewed_commit": "ac6ef95e12335bdc054ccaaa96c32474cf8789ea"
     },
     {
       "name": "SlideMuse",
@@ -37,7 +54,14 @@
       "origin": "external",
       "url": "https://github.com/helloo1568/slidemuse",
       "zh": "把论文或笔记做成幻灯片，或将现有页面还原成可编辑的 PPTX。",
-      "en": "Turn notes into slides or reconstruct editable PPTX pages."
+      "en": "Turn notes into slides or reconstruct editable PPTX pages.",
+      "path": "skills/slidemuse",
+      "kind": "submodule",
+      "author": "风清云影 · helloo1568",
+      "license": "MIT",
+      "license_url": "https://github.com/helloo1568/slidemuse/blob/cf7fc426fcde21b20ab1a83826643025f06b2c51/LICENSE",
+      "entry": "https://github.com/helloo1568/slidemuse/blob/cf7fc426fcde21b20ab1a83826643025f06b2c51/SKILL.md",
+      "commit": "cf7fc426fcde21b20ab1a83826643025f06b2c51"
     },
     {
       "name": "PPT Master",
@@ -45,7 +69,14 @@
       "origin": "external",
       "url": "https://github.com/hugohe3/ppt-master",
       "zh": "从材料生成 SVG 页面，再导出 PPTX。",
-      "en": "Design slides in SVG and export them to PPTX."
+      "en": "Design slides in SVG and export them to PPTX.",
+      "path": "skills/ppt-master",
+      "kind": "guide",
+      "author": "Hugo He · hugohe3",
+      "license": "MIT",
+      "license_url": "https://github.com/hugohe3/ppt-master/blob/2dacfc3b08fcd6cf1bda35a77c71c28979c64e5d/LICENSE",
+      "entry": "https://github.com/hugohe3/ppt-master/blob/2dacfc3b08fcd6cf1bda35a77c71c28979c64e5d/skills/ppt-master/SKILL.md",
+      "reviewed_commit": "2dacfc3b08fcd6cf1bda35a77c71c28979c64e5d"
     },
     {
       "name": "sy-style-100",
@@ -53,7 +84,14 @@
       "origin": "external",
       "url": "https://github.com/xiaoxiong20xx-code/sy-style-100",
       "zh": "查看用代码渲染的视频案例，按风格挑选示例。",
-      "en": "Browse video examples rendered from code."
+      "en": "Browse video examples rendered from code.",
+      "path": "skills/sy-style-100",
+      "kind": "submodule",
+      "author": "肖雄 XIAOXIONG",
+      "license": "MIT",
+      "license_url": "https://github.com/xiaoxiong20xx-code/sy-style-100/blob/e41dee31a5c05dffa12b2f241378e648d2a22df6/LICENSE",
+      "entry": "https://github.com/xiaoxiong20xx-code/sy-style-100/blob/e41dee31a5c05dffa12b2f241378e648d2a22df6/skills/sy-style-100/SKILL.md",
+      "commit": "e41dee31a5c05dffa12b2f241378e648d2a22df6"
     },
     {
       "name": "Video Shotcraft",
@@ -61,7 +99,14 @@
       "origin": "external",
       "url": "https://github.com/Vincentwei1021/video-shotcraft",
       "zh": "用镜头设计和 Remotion 制作产品短片。",
-      "en": "Plan shots and build product videos with Remotion."
+      "en": "Plan shots and build product videos with Remotion.",
+      "path": "skills/video-shotcraft",
+      "kind": "submodule",
+      "author": "Vincent Wei · Vincentwei1021",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/7c8f06b6720833a48809f2201d8085b78fa4a486/LICENSE",
+      "entry": "https://github.com/Vincentwei1021/video-shotcraft/blob/7c8f06b6720833a48809f2201d8085b78fa4a486/SKILL.md",
+      "commit": "7c8f06b6720833a48809f2201d8085b78fa4a486"
     },
     {
       "name": "RuiC Motion Reel",
@@ -69,7 +114,14 @@
       "origin": "external",
       "url": "https://github.com/HRuiCcc/RuiC-motion-reel",
       "zh": "用代码制作动态排版和图形短片。",
-      "en": "Animate typography and motion graphics."
+      "en": "Animate typography and motion graphics.",
+      "path": "skills/ruic-motion-reel",
+      "kind": "submodule",
+      "author": "HRuiCcc",
+      "license": "MIT + OFL-1.1",
+      "license_url": "https://github.com/HRuiCcc/RuiC-motion-reel/blob/bc1ffd2a114249c7719a119dfd892ca277a05d78/LICENSE",
+      "entry": "https://github.com/HRuiCcc/RuiC-motion-reel/blob/bc1ffd2a114249c7719a119dfd892ca277a05d78/SKILL.md",
+      "commit": "bc1ffd2a114249c7719a119dfd892ca277a05d78"
     },
     {
       "name": "RuiC Pixel Explainer",
@@ -77,7 +129,14 @@
       "origin": "external",
       "url": "https://github.com/HRuiCcc/RuiC-pixel-explainer",
       "zh": "用像素风场景讲解概念。",
-      "en": "Explain concepts with pixel-art scenes."
+      "en": "Explain concepts with pixel-art scenes.",
+      "path": "skills/ruic-pixel-explainer",
+      "kind": "guide",
+      "author": "HRuiCcc",
+      "license": null,
+      "license_url": null,
+      "entry": "https://github.com/HRuiCcc/RuiC-pixel-explainer/blob/16b539a12a3e863d8f731463a21822a7e99b0613/SKILL.md",
+      "reviewed_commit": "16b539a12a3e863d8f731463a21822a7e99b0613"
     },
     {
       "name": "Anything2Explainer",
@@ -85,7 +144,14 @@
       "origin": "external",
       "url": "https://github.com/Vincentwei1021/anything2explainer",
       "zh": "制作动态图解。工具采用非商业许可，商用前请查阅上游条款。",
-      "en": "Create animated explainers. The toolkit has noncommercial terms."
+      "en": "Create animated explainers. The toolkit has noncommercial terms.",
+      "path": "skills/anything2explainer",
+      "kind": "guide",
+      "author": "Vincent Wei · Vincentwei1021",
+      "license": "PolyForm Noncommercial 1.0.0",
+      "license_url": "https://github.com/Vincentwei1021/anything2explainer/blob/107d6dc8d94584129e8c3c6fb2ae57b88d959ae9/LICENSE",
+      "entry": "https://github.com/Vincentwei1021/anything2explainer/blob/107d6dc8d94584129e8c3c6fb2ae57b88d959ae9/SKILL.md",
+      "reviewed_commit": "107d6dc8d94584129e8c3c6fb2ae57b88d959ae9"
     },
     {
       "name": "Video Use",
@@ -93,7 +159,14 @@
       "origin": "external",
       "url": "https://github.com/browser-use/video-use",
       "zh": "转写、剪辑和调色已有视频素材。",
-      "en": "Transcribe, edit and grade existing footage."
+      "en": "Transcribe, edit and grade existing footage.",
+      "path": "skills/video-use",
+      "kind": "submodule",
+      "author": "Browser Use",
+      "license": "MIT",
+      "license_url": "https://github.com/browser-use/video-use/blob/43cfc566833548093455c9d4a46bd69913b7e552/LICENSE",
+      "entry": "https://github.com/browser-use/video-use/blob/43cfc566833548093455c9d4a46bd69913b7e552/SKILL.md",
+      "commit": "43cfc566833548093455c9d4a46bd69913b7e552"
     },
     {
       "name": "Finesse Brief",
@@ -101,7 +174,14 @@
       "origin": "external",
       "url": "https://github.com/mouse-lin/finesse-brief",
       "zh": "把一句需求展开为工作台功能和页面说明。",
-      "en": "Scope a workbench before building its interface."
+      "en": "Scope a workbench before building its interface.",
+      "path": "skills/finesse-brief",
+      "kind": "submodule",
+      "author": "西瓜同学 · mouse-lin",
+      "license": "MIT",
+      "license_url": "https://github.com/mouse-lin/finesse-brief/blob/d1f45618b605587b882a20d72eb0d8ec666990bd/LICENSE",
+      "entry": "https://github.com/mouse-lin/finesse-brief/blob/d1f45618b605587b882a20d72eb0d8ec666990bd/skills/finesse-brief/SKILL.md",
+      "commit": "d1f45618b605587b882a20d72eb0d8ec666990bd"
     },
     {
       "name": "Frontend Design",
@@ -109,7 +189,14 @@
       "origin": "external",
       "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
       "zh": "根据需求编写前端界面。",
-      "en": "Build a frontend from a design brief."
+      "en": "Build a frontend from a design brief.",
+      "path": "skills/frontend-design",
+      "kind": "guide",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/LICENSE.txt",
+      "entry": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md",
+      "reviewed_commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
     },
     {
       "name": "Taste Skill",
@@ -117,7 +204,14 @@
       "origin": "external",
       "url": "https://github.com/Leonxlnx/taste-skill",
       "zh": "检查页面布局、字体和视觉细节。",
-      "en": "Review layouts, typography and visual details."
+      "en": "Review layouts, typography and visual details.",
+      "path": "skills/design-taste-frontend",
+      "kind": "guide",
+      "author": "Leonxlnx",
+      "license": "MIT",
+      "license_url": "https://github.com/Leonxlnx/taste-skill/blob/033b4aa63209158a6a8dd90c8a20bc2e782efbca/LICENSE",
+      "entry": "https://github.com/Leonxlnx/taste-skill/blob/033b4aa63209158a6a8dd90c8a20bc2e782efbca/skills/taste-skill/SKILL.md",
+      "reviewed_commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca"
     },
     {
       "name": "UI UX Pro Max",
@@ -125,7 +219,14 @@
       "origin": "external",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "zh": "查找配色、排版和设计系统建议。",
-      "en": "Explore palettes, typography and design systems."
+      "en": "Explore palettes, typography and design systems.",
+      "path": "plugins/ui-ux-pro-max",
+      "kind": "submodule",
+      "author": "Next Level Builder",
+      "license": "MIT",
+      "license_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6/LICENSE",
+      "entry": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6/.claude/skills/ui-ux-pro-max/SKILL.md",
+      "commit": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6"
     },
     {
       "name": "EasyEDA API",
@@ -133,7 +234,14 @@
       "origin": "external",
       "url": "https://github.com/easyeda/easyeda-api-skill",
       "zh": "查阅嘉立创 EDA 专业版 API 与扩展开发示例。",
-      "en": "Find EasyEDA Pro API references and extension examples."
+      "en": "Find EasyEDA Pro API references and extension examples.",
+      "path": "skills/easyeda-api",
+      "kind": "guide",
+      "author": "EasyEDA",
+      "license": null,
+      "license_url": null,
+      "entry": "https://github.com/easyeda/easyeda-api-skill/blob/1f841b5c931da104c0428385c14e9ec7c2f28b8d/SKILL.md",
+      "reviewed_commit": "1f841b5c931da104c0428385c14e9ec7c2f28b8d"
     }
   ]
 }

@@ -1,6 +1,36 @@
 [submodule "skills/physics-experiment-project-book"]
 	path = skills/physics-experiment-project-book
 	url = https://github.com/Qbqio/physics-experiment-project-book.git
+	shallow = true
 [submodule "plugins/workbuddy-bridge"]
 	path = plugins/workbuddy-bridge
 	url = https://github.com/Qbqio/workbuddy-bridge.git
+	shallow = true
+[submodule "skills/slidemuse"]
+	path = skills/slidemuse
+	url = https://github.com/helloo1568/slidemuse.git
+	shallow = true
+[submodule "skills/sy-style-100"]
+	path = skills/sy-style-100
+	url = https://github.com/xiaoxiong20xx-code/sy-style-100.git
+	shallow = true
+[submodule "skills/video-shotcraft"]
+	path = skills/video-shotcraft
+	url = https://github.com/Vincentwei1021/video-shotcraft.git
+	shallow = true
+[submodule "skills/ruic-motion-reel"]
+	path = skills/ruic-motion-reel
+	url = https://github.com/HRuiCcc/RuiC-motion-reel.git
+	shallow = true
+[submodule "skills/video-use"]
+	path = skills/video-use
+	url = https://github.com/browser-use/video-use.git
+	shallow = true
+[submodule "skills/finesse-brief"]
+	path = skills/finesse-brief
+	url = https://github.com/mouse-lin/finesse-brief.git
+	shallow = true
+[submodule "plugins/ui-ux-pro-max"]
+	path = plugins/ui-ux-pro-max
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+	shallow = true
