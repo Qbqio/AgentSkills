@@ -1,0 +1,6 @@
+[submodule "skills/physics-experiment-project-book"]
+	path = skills/physics-experiment-project-book
+	url = https://github.com/Qbqio/physics-experiment-project-book.git
+[submodule "plugins/workbuddy-bridge"]
+	path = plugins/workbuddy-bridge
+	url = https://github.com/Qbqio/workbuddy-bridge.git

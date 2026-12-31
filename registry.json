@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "name": "物理实验项目书",
+      "category": "科研写作",
+      "origin": "original",
+      "url": "https://github.com/Qbqio/physics-experiment-project-book",
+      "zh": "根据实验记录梳理项目书，检查图表、有效数字和不确定度。",
+      "en": "Review physics competition reports, figures, significant digits and uncertainty.",
+      "path": "skills/physics-experiment-project-book",
+      "commit": "9d8d1a8a6a5accd3ef4dc34055187a5cfcc2aae1"
+    },
+    {
+      "name": "WorkBuddy Bridge",
+      "category": "桌面协作",
+      "origin": "fork",
+      "url": "https://github.com/Qbqio/workbuddy-bridge",
+      "zh": "让 Codex 在 Windows 上调用 WorkBuddy，支持派单恢复、文档复核和禁止强制重启。",
+      "en": "Delegate tasks from Codex on Windows, recover results and queue documents for review without forced restarts.",
+      "upstream": "https://github.com/luoliabalabala/workbuddy-bridge",
+      "path": "plugins/workbuddy-bridge",
+      "commit": "582e90be20c021060ea1f23031030038e2f967a0"
+    },
+    {
+      "name": "REA",
+      "category": "开发工具",
+      "origin": "fork",
+      "url": "https://github.com/Qbqio/rea",
+      "zh": "查看本地软件分析工具的项目分支和上游说明。",
+      "en": "Explore the local software analysis toolkit and its upstream documentation.",
+      "upstream": "https://github.com/morluto/rea"
+    },
+    {
+      "name": "SlideMuse",
+      "category": "演示文稿",
+      "origin": "external",
+      "url": "https://github.com/helloo1568/slidemuse",
+      "zh": "把论文或笔记做成幻灯片，或将现有页面还原成可编辑的 PPTX。",
+      "en": "Turn notes into slides or reconstruct editable PPTX pages."
+    },
+    {
+      "name": "PPT Master",
+      "category": "演示文稿",
+      "origin": "external",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "zh": "从材料生成 SVG 页面，再导出 PPTX。",
+      "en": "Design slides in SVG and export them to PPTX."
+    },
+    {
+      "name": "sy-style-100",
+      "category": "视频制作",
+      "origin": "external",
+      "url": "https://github.com/xiaoxiong20xx-code/sy-style-100",
+      "zh": "查看用代码渲染的视频案例，按风格挑选示例。",
+      "en": "Browse video examples rendered from code."
+    },
+    {
+      "name": "Video Shotcraft",
+      "category": "视频制作",
+      "origin": "external",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "zh": "用镜头设计和 Remotion 制作产品短片。",
+      "en": "Plan shots and build product videos with Remotion."
+    },
+    {
+      "name": "RuiC Motion Reel",
+      "category": "视频制作",
+      "origin": "external",
+      "url": "https://github.com/HRuiCcc/RuiC-motion-reel",
+      "zh": "用代码制作动态排版和图形短片。",
+      "en": "Animate typography and motion graphics."
+    },
+    {
+      "name": "RuiC Pixel Explainer",
+      "category": "视频制作",
+      "origin": "external",
+      "url": "https://github.com/HRuiCcc/RuiC-pixel-explainer",
+      "zh": "用像素风场景讲解概念。",
+      "en": "Explain concepts with pixel-art scenes."
+    },
+    {
+      "name": "Anything2Explainer",
+      "category": "视频制作",
+      "origin": "external",
+      "url": "https://github.com/Vincentwei1021/anything2explainer",
+      "zh": "制作动态图解。工具采用非商业许可，商用前请查阅上游条款。",
+      "en": "Create animated explainers. The toolkit has noncommercial terms."
+    },
+    {
+      "name": "Video Use",
+      "category": "视频制作",
+      "origin": "external",
+      "url": "https://github.com/browser-use/video-use",
+      "zh": "转写、剪辑和调色已有视频素材。",
+      "en": "Transcribe, edit and grade existing footage."
+    },
+    {
+      "name": "Finesse Brief",
+      "category": "界面设计",
+      "origin": "external",
+      "url": "https://github.com/mouse-lin/finesse-brief",
+      "zh": "把一句需求展开为工作台功能和页面说明。",
+      "en": "Scope a workbench before building its interface."
+    },
+    {
+      "name": "Frontend Design",
+      "category": "界面设计",
+      "origin": "external",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "zh": "根据需求编写前端界面。",
+      "en": "Build a frontend from a design brief."
+    },
+    {
+      "name": "Taste Skill",
+      "category": "界面设计",
+      "origin": "external",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "zh": "检查页面布局、字体和视觉细节。",
+      "en": "Review layouts, typography and visual details."
+    },
+    {
+      "name": "UI UX Pro Max",
+      "category": "界面设计",
+      "origin": "external",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "zh": "查找配色、排版和设计系统建议。",
+      "en": "Explore palettes, typography and design systems."
+    },
+    {
+      "name": "EasyEDA API",
+      "category": "开发工具",
+      "origin": "external",
+      "url": "https://github.com/easyeda/easyeda-api-skill",
+      "zh": "查阅嘉立创 EDA 专业版 API 与扩展开发示例。",
+      "en": "Find EasyEDA Pro API references and extension examples."
+    }
+  ]
+}
